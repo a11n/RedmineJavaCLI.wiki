@@ -8,8 +8,6 @@ Let's display a list of available commands:
 >redmine help
 usage: redmine <command> [<args>]
 
-usage: redmine <command> [<args>]
-
 help          [<command>]       Display general help or (if provided) command help.  
 connect       <url> <apiKey>    Connect to server using API key for authentication.  
 projects                        Display your projects.                               
