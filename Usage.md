@@ -1,9 +1,3 @@
-# RedmineJavaCLI [![Build Status](https://travis-ci.org/a11n/RedmineJavaCLI.svg)](https://travis-ci.org/a11n/RedmineJavaCLI) [![Coverage Status](https://coveralls.io/repos/a11n/RedmineJavaCLI/badge.svg)](https://coveralls.io/r/a11n/RedmineJavaCLI)
-
-A Redmine CLI written in Java.
-
-##Usage
-
 For convenience I recommend to create an alias first:
 ```shell
 alias redmine="java -jar /<pathToJar>/RedmineJavaCli-1.0.jar $@"
