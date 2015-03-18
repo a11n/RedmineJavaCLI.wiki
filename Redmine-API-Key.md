@@ -2,7 +2,7 @@ In order to use this tool you are required to provide an **API key** for authent
 
 ##Where could I find my API key
 1. Login into Redmine
-2. Click "My Account" (upper right corner)
+2. Click "My account" (in the upper right corner)
 3. On the right-hand-side panel you could find your API key within the *API access key* section
 4. Copy this key.
 
